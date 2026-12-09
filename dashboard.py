@@ -6,11 +6,11 @@ import numpy as np
 import pandas as pd
 
 from common import clean_json_records
-from .cache import cached_preprocess, cached_profile
-from .preprocessing import preprocess
-from .profiling import profile_data
-from .recommendations import build_recommendations
-from .validation import build_apriori_readiness, build_validation_audit
+from cache import cached_preprocess, cached_profile
+from preprocessing import preprocess
+from profiling import profile_data
+from recommendations import build_recommendations
+from validation import build_apriori_readiness, build_validation_audit
 
 def calculate_analysis(w, options=None, progress_callback=None):
     raw = w["raw"]
