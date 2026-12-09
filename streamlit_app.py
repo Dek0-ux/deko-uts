@@ -91,7 +91,7 @@ def _render_cover():
 
     with right:
         with st.container(border=True):
-            image = BASE_DIR / "static" / "img" / "deko.jpg"
+            image = BASE_DIR / "deko.jpg"
 
             if image.is_file():
                 st.image(str(image), width=180)
