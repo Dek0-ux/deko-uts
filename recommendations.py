@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-from .common import money, thousands
+from common import money, thousands
 
 def build_recommendations(w):
     r = w.get("results") or {}
