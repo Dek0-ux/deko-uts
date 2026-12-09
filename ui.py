@@ -9,8 +9,9 @@ import numpy as np
 import pandas as pd
 import streamlit as st
 
-from .apriori import run_apriori
-from .common import (
+
+from apriori import run_apriori
+from common import (
     ALLOWED_EXTENSIONS,
     BASE_DIR,
     allowed,
@@ -18,17 +19,17 @@ from .common import (
     read_uploaded,
     thousands,
 )
-from .dashboard import calculate_analysis
-from .export import build_excel_report, build_pdf_report
-from .kmeans import run_kmeans
-from .prediction import (
+from dashboard import calculate_analysis
+from export import build_excel_report, build_pdf_report
+from kmeans import run_kmeans
+from prediction import (
     PREDICTION_METHODS,
     forecast_monthly_series,
     monthly_target_series,
     predict_customer_segment,
     recommend_from_basket,
 )
-from .visualizations import (
+from visualizations import (
     audit_severity_figure,
     bar_figure,
     boxplot_figure,
@@ -45,6 +46,7 @@ from .visualizations import (
     rules_scatter_figure,
     rows_flow_figure,
 )
+
 
 LOGGER = logging.getLogger(__name__)
 
