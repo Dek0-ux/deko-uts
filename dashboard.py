@@ -5,7 +5,7 @@ from datetime import datetime
 import numpy as np
 import pandas as pd
 
-from .common import clean_json_records
+from common import clean_json_records
 from .cache import cached_preprocess, cached_profile
 from .preprocessing import preprocess
 from .profiling import profile_data
