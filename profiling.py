@@ -3,7 +3,7 @@ from __future__ import annotations
 import numpy as np
 import pandas as pd
 
-from .common import clean_json_records, json_safe
+from common import clean_json_records, json_safe
 
 def profile_data(df):
     cols = []
