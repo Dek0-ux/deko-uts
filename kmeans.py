@@ -3,8 +3,8 @@ from __future__ import annotations
 import numpy as np
 import pandas as pd
 
-from .common import clean_json_records
-from .recommendations import build_recommendations
+from common import clean_json_records
+from recommendations import build_recommendations
 
 def run_kmeans(w):
     from sklearn.cluster import KMeans
