@@ -2,8 +2,8 @@ from __future__ import annotations
 
 import pandas as pd
 
-from .common import thousands
-from .recommendations import build_recommendations
+from common import thousands
+from recommendations import build_recommendations
 
 def _apriori_fallback(matrix, min_support, max_len=4):
     """Pure pandas Apriori used when mlxtend is unavailable."""
