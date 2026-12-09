@@ -4,8 +4,8 @@ import io
 
 import pandas as pd
 
-from .common import money
-from .dashboard import calculate_analysis
+from common import money
+from dashboard import calculate_analysis
 
 def build_excel_report(w):
     if w.get("raw") is None:
