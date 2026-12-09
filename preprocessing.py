@@ -5,7 +5,7 @@ import re
 import numpy as np
 import pandas as pd
 
-from .common import resolve_columns
+from common import resolve_columns
 
 def preprocess(
     df,
