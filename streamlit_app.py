@@ -6,9 +6,9 @@ import secrets
 
 import streamlit as st
 
-from modules.authentication import authenticate, auth_is_configured, load_auth_settings
-from modules.common import BASE_DIR, NAV, NAV_GROUPS, create_workspace
-from modules.ui import render_page
+from authentication import authenticate, auth_is_configured, load_auth_settings
+from common import BASE_DIR, NAV, NAV_GROUPS, create_workspace
+from ui import render_page
 
 
 LOGGER = logging.getLogger("retail_intelligence")
