@@ -3,7 +3,7 @@ from __future__ import annotations
 import numpy as np
 import pandas as pd
 
-from .common import thousands
+from common import thousands
 
 def build_validation_audit(raw, clean, cols):
     """Rule-based audit trail. Findings are recorded, never silently deleted."""
