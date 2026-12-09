@@ -8,7 +8,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-BASE_DIR = Path(__file__).resolve().parents[1]
+BASE_DIR = Path(__file__).resolve().parent
 ALLOWED_EXTENSIONS = {".xlsx", ".xls", ".csv"}
 
 NAV = [
